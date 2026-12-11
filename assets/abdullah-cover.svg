@@ -1,85 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
   <title id="title">Abdullah Al-Basheri — Information Technology Student</title>
-  <desc id="desc">A dark, modern technology-themed portfolio cover with a direct portfolio call to action.</desc>
+  <desc id="desc">A clean technology portfolio banner with a direct link to Abdullah's portfolio.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#081323"/>
-      <stop offset="0.55" stop-color="#101D38"/>
-      <stop offset="1" stop-color="#17143A"/>
+      <stop offset="0" stop-color="#081426"/>
+      <stop offset=".58" stop-color="#10213D"/>
+      <stop offset="1" stop-color="#19183B"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#55E6C1"/>
-      <stop offset="1" stop-color="#8B9CFF"/>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#64F0CB"/>
+      <stop offset="1" stop-color="#79B9FF"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#4DE2C1" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#4DE2C1" stop-opacity="0"/>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#48E3C0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#48E3C0" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#A9B8D0" stroke-opacity=".07" stroke-width="1"/>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#B9C8E0" stroke-opacity=".055" stroke-width="1"/>
     </pattern>
-    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="22"/>
-    </filter>
   </defs>
 
-  <rect width="1200" height="430" rx="28" fill="url(#bg)"/>
-  <rect width="1200" height="430" rx="28" fill="url(#grid)"/>
-  <circle cx="970" cy="205" r="250" fill="url(#glow)" filter="url(#soft)"/>
-  <path d="M0 365C230 300 380 465 650 380S1010 300 1200 350V430H0Z" fill="#0A1428" opacity=".45"/>
-  <path d="M770 0L1200 0L1200 430L1030 430Z" fill="#7C72FF" opacity=".045"/>
+  <rect width="1200" height="500" rx="30" fill="url(#bg)"/>
+  <rect width="1200" height="500" rx="30" fill="url(#grid)"/>
+  <circle cx="990" cy="235" r="300" fill="url(#halo)"/>
+  <path d="M720 0H1200V500H900C1020 350 850 180 720 0Z" fill="#7D83FF" opacity=".045"/>
 
-  <!-- Decorative connection paths -->
-  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".55">
-    <path d="M810 112L925 72L1040 125L1112 75"/>
-    <path d="M810 112L865 240L1015 290L1110 220"/>
-    <path d="M925 72L965 185L1040 125"/>
-    <path d="M965 185L1110 220"/>
+  <!-- Subtle connected technology motif -->
+  <g fill="none" stroke="url(#mint)" stroke-width="2.5" opacity=".58">
+    <path d="M820 112L946 70L1062 128L1128 78"/>
+    <path d="M820 112L866 270L1010 322L1120 240"/>
+    <path d="M946 70L980 202L1062 128"/>
+    <path d="M980 202L1120 240"/>
   </g>
-  <g fill="#55E6C1">
-    <circle cx="810" cy="112" r="5"/><circle cx="925" cy="72" r="5"/>
-    <circle cx="1040" cy="125" r="5"/><circle cx="1112" cy="75" r="5"/>
-    <circle cx="865" cy="240" r="5"/><circle cx="1015" cy="290" r="5"/>
-    <circle cx="1110" cy="220" r="5"/><circle cx="965" cy="185" r="6"/>
-  </g>
-
-  <!-- Main code tile -->
-  <g transform="translate(885 135)">
-    <rect x="0" y="0" width="190" height="118" rx="20" fill="#111F3B" stroke="#6E83B7" stroke-opacity=".65"/>
-    <rect x="18" y="18" width="154" height="10" rx="5" fill="#263A60"/>
-    <circle cx="27" cy="23" r="3" fill="#55E6C1"/>
-    <circle cx="39" cy="23" r="3" fill="#8B9CFF"/>
-    <circle cx="51" cy="23" r="3" fill="#F4C46A"/>
-    <text x="95" y="82" fill="#EAF4FF" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
-    <path d="M25 96H67M78 96H112M123 96H160" stroke="#55E6C1" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+  <g fill="#65EBD0">
+    <circle cx="820" cy="112" r="6"/><circle cx="946" cy="70" r="6"/>
+    <circle cx="1062" cy="128" r="6"/><circle cx="1128" cy="78" r="6"/>
+    <circle cx="866" cy="270" r="6"/><circle cx="1010" cy="322" r="6"/>
+    <circle cx="1120" cy="240" r="6"/><circle cx="980" cy="202" r="7"/>
   </g>
 
-  <!-- Small capability nodes -->
-  <g font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">
-    <rect x="755" y="54" width="82" height="38" rx="12" fill="#142B42" stroke="#55E6C1" stroke-opacity=".7"/>
-    <text x="796" y="79" fill="#BDF8E9" font-size="14">WEB</text>
-    <rect x="1070" y="112" width="78" height="38" rx="12" fill="#25234B" stroke="#9A91FF" stroke-opacity=".8"/>
-    <text x="1109" y="137" fill="#D7D2FF" font-size="14">AI</text>
-    <rect x="1068" y="286" width="88" height="38" rx="12" fill="#142B42" stroke="#55E6C1" stroke-opacity=".7"/>
-    <text x="1112" y="311" fill="#BDF8E9" font-size="14">DATA</text>
-    <rect x="790" y="267" width="92" height="38" rx="12" fill="#25234B" stroke="#9A91FF" stroke-opacity=".8"/>
-    <text x="836" y="292" fill="#D7D2FF" font-size="14">DESIGN</text>
+  <!-- Main visual -->
+  <g transform="translate(875 145)">
+    <rect x="0" y="0" width="220" height="145" rx="22" fill="#101E39" stroke="#8EA4CE" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M0 42H220" stroke="#8EA4CE" stroke-opacity=".2"/>
+    <circle cx="25" cy="22" r="5" fill="#62E9C9"/>
+    <circle cx="43" cy="22" r="5" fill="#8C98FF"/>
+    <circle cx="61" cy="22" r="5" fill="#F5C46C"/>
+    <text x="110" y="103" fill="#F4F8FF" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+    <path d="M38 122H83M94 122H126M137 122H181" stroke="#61E8C9" stroke-width="4" stroke-linecap="round" opacity=".85"/>
   </g>
 
-  <!-- Text block -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+    <rect x="770" y="55" width="92" height="44" rx="14" fill="#132D43" stroke="#65EBD0" stroke-opacity=".75"/>
+    <text x="816" y="84" fill="#C8FFF1" font-size="19">WEB</text>
+    <rect x="1080" y="112" width="78" height="44" rx="14" fill="#28254E" stroke="#9B9AFF" stroke-opacity=".8"/>
+    <text x="1119" y="141" fill="#E0DEFF" font-size="19">AI</text>
+    <rect x="1075" y="330" width="100" height="44" rx="14" fill="#132D43" stroke="#65EBD0" stroke-opacity=".75"/>
+    <text x="1125" y="359" fill="#C8FFF1" font-size="19">DATA</text>
+    <rect x="785" y="330" width="118" height="44" rx="14" fill="#28254E" stroke="#9B9AFF" stroke-opacity=".8"/>
+    <text x="844" y="359" fill="#E0DEFF" font-size="18">DESIGN</text>
+  </g>
+
+  <!-- Name and details -->
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="78" y="82" fill="#70E7CB" font-size="15" font-weight="700" letter-spacing="3">INFORMATION TECHNOLOGY STUDENT</text>
-    <text x="76" y="158" fill="#FFFFFF" font-size="53" font-weight="700" letter-spacing="-1.2">Abdullah Al-Basheri</text>
-    <text x="80" y="205" fill="#C5D2E7" font-size="21">Software Engineering  ·  Web Development</text>
-    <text x="80" y="238" fill="#C5D2E7" font-size="21">Artificial Intelligence  ·  Data Analysis</text>
+    <text x="78" y="88" fill="#6CEBD0" font-size="19" font-weight="700" letter-spacing="4">INFORMATION TECHNOLOGY STUDENT</text>
+    <text x="74" y="185" fill="#FFFFFF" font-size="70" font-weight="700" letter-spacing="-1.8">Abdullah Al-Basheri</text>
+    <text x="80" y="242" fill="#D2DDF0" font-size="28">Software Engineering  ·  Web Development</text>
+    <text x="80" y="282" fill="#D2DDF0" font-size="28">Artificial Intelligence  ·  Data Analysis</text>
 
-    <rect x="80" y="276" width="202" height="34" rx="17" fill="#153D43" stroke="#55E6C1" stroke-opacity=".55"/>
-    <circle cx="99" cy="293" r="5" fill="#55E6C1"/>
-    <text x="114" y="298" fill="#BDF8E9" font-size="13" font-weight="700" letter-spacing="1.1">OPEN TO INTERNSHIPS</text>
+    <rect x="80" y="325" width="255" height="48" rx="24" fill="#123F43" stroke="#63EBD0" stroke-opacity=".7" stroke-width="1.5"/>
+    <circle cx="105" cy="349" r="7" fill="#63EBD0"/>
+    <text x="126" y="357" fill="#C9FFF2" font-size="19" font-weight="700" letter-spacing="1.2">OPEN TO INTERNSHIPS</text>
 
-    <rect x="80" y="337" width="244" height="54" rx="15" fill="url(#accent)"/>
-    <text x="103" y="371" fill="#071827" font-size="15" font-weight="700" letter-spacing=".7">OPEN PORTFOLIO</text>
-    <path d="M286 364H305M297 356L305 364L297 372" fill="none" stroke="#071827" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="345" y="370" fill="#A9B8D0" font-size="14">abdullah-tech1.netlify.app</text>
+    <a href="https://abdullah-tech1.netlify.app/">
+      <rect x="80" y="405" width="285" height="64" rx="17" fill="url(#mint)"/>
+      <text x="110" y="445" fill="#071827" font-size="22" font-weight="700" letter-spacing=".6">VISIT MY PORTFOLIO</text>
+      <path d="M324 437H345M337 428L346 437L337 446" fill="none" stroke="#071827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </a>
+    <text x="392" y="444" fill="#B5C5DD" font-size="20">abdullah-tech1.netlify.app</text>
   </g>
 </svg>
